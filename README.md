@@ -21,12 +21,6 @@ I been a permanent resident in the US since 2025 and currently aiming to transit
 - **Vue**
 - **MySQL**
 
-### 🌱 I’m currently learning ...
-- Python :: for tinkering on mini projects on Raspberry Pi
-- React :: though so far I prefer Vue & AlpineJS
-- [Datastar](https://data-star.dev) :: a lightweight reactive framework for building everything from simple sites to real-time collaborative web apps without any js.
-
-
 ### 👥 Some great clients I've created work for ...
 
 A.M.Heath • Rogers, Coleridge & White • Janklow & Nesbit UK • ILA : Intercontinental Literary Agency • Greene & Heaton • Luigi Bonomi Associates • Greyhound Literary • Lutyens & Rubinstein • Jonathan Conway • Georgina Capel Associates • Estate of A.S.Byatt • Jane Thynne (author) • John Sutherland (author) • Ha-Joon Chang (economist) • Eilean Shona (vacation rentals) • El Fenn • Beldi Hotels • L'Iglesia • 33 Rue Majorelle • Palais Aziza • Dar Mo'da • Dar Imiri • Riad Dari • Clarendon Financial Planning • Outlook Expeditions • Augustus Brown Architects • River Arts Club • Creative Jam

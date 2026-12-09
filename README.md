@@ -7,7 +7,7 @@ I mostly do solo work with companies and private clients, working on web applica
 ### 🛠 Open source
 I've had PRs merged into ... 
 - Laravel: [mobile safe-area insets on the exception renderer](https://github.com/laravel/framework/pull/59341) & [dominant color detection for the image driver](https://github.com/laravel/framework/pull/60932) 
-- NativePHP: [fonts overhaul on SuperNative's mobile-ui plugin](https://github.com/NativePHP/mobile-ui/pull/31)
+- NativePHP: [fonts overhaul on SuperNative's mobile-ui plugin](https://github.com/NativePHP/mobile-ui/pull/31) & [device thermal state and extra getInfo telemetry on mobile-air](https://github.com/NativePHP/mobile-air/pull/359)
 
 ### 🔭 I’m currently working on ...
 I been a permanent resident in the US since 2025 and currently enjoying AI agent orchestration. Building, re-building and improving support for pre-existing sites and apps; bringing them up to speed in the AI era.
